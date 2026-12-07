@@ -1,211 +1,211 @@
 snapshot_date,dimension_type,dimension_id,dimension_label,count_recent,count_prior,share_recent,share_prior,yoy_share_change,rank_recent,taxonomy_version,data_version
-2016-12-31,field_total,ALL,All linguistics (union),146873,168521,1.0,1.0,0.0,0,spine-year,
-2016-12-31,construct,ox_language_studies,Language Studies,15884,14874,0.108147856,0.088261997,0.019885859,1,spine-year,openalex
-2016-12-31,construct,ox_language_learning,Language Learning,7904,7372,0.053815201,0.04374529,0.010069911,2,spine-year,openalex
-2016-12-31,construct,ox_language_teaching,Language Teaching,7484,7004,0.050955587,0.041561586,0.009394002,3,spine-year,openalex
-2016-12-31,construct,ox_learners,Learners,7215,6920,0.049124073,0.041063132,0.008060942,4,spine-year,openalex
-2016-12-31,construct,ox_meaning,Meaning,6518,6619,0.044378477,0.039277004,0.005101473,5,spine-year,openalex
-2016-12-31,construct,ox_corpus,Corpus,5829,5383,0.039687349,0.031942607,0.007744742,6,spine-year,openalex
-2016-12-31,construct,ox_language_education,Language Education,4939,4690,0.033627692,0.027830359,0.005797333,7,spine-year,openalex
-2016-12-31,construct,ox_grammar,Grammar,4224,4032,0.028759541,0.023925802,0.004833739,8,spine-year,openalex
-2016-12-31,construct,ox_language_change,Language Change,3836,3664,0.026117802,0.021742097,0.004375705,9,spine-year,openalex
-2016-12-31,construct,ox_grammaticalization,Grammaticalization,3666,3546,0.02496034,0.021041888,0.003918452,10,spine-year,openalex
-2016-12-31,construct,ox_discourse_study,Discourse Study,3279,3165,0.02232541,0.018781042,0.003544368,11,spine-year,openalex
-2016-12-31,construct,ox_discourse_analysis,Discourse Analysis,3163,3119,0.021535612,0.018508079,0.003027533,12,spine-year,openalex
-2016-12-31,construct,ox_pragmatics,Pragmatics,3095,3118,0.021072627,0.018502145,0.002570482,13,spine-year,openalex
-2016-12-31,construct,ox_teaching_methods,Teaching Methods,2690,2539,0.018315143,0.015066372,0.003248771,14,spine-year,openalex
-2016-12-31,construct,ox_pedagogy,Pedagogy,2579,2417,0.017559388,0.014342426,0.003216962,15,spine-year,openalex
-2016-12-31,construct,ox_perception,Perception,2413,2354,0.01642916,0.013968586,0.002460574,16,spine-year,openalex
-2016-12-31,construct,ox_dialects,Dialects,2410,2425,0.016408734,0.014389898,0.002018836,17,spine-year,openalex
-2016-12-31,construct,ox_dictionaries,Dictionaries,2400,2335,0.016340648,0.01385584,0.002484808,18,spine-year,openalex
-2016-12-31,construct,ox_bilingual,Bilingual,2351,2097,0.016007026,0.012443553,0.003563473,19,spine-year,openalex
-2016-12-31,construct,ox_bilingualism,Bilingualism,2351,2097,0.016007026,0.012443553,0.003563473,20,spine-year,openalex
-2016-12-31,construct,ox_usage,Usage,2180,2175,0.014842755,0.012906403,0.001936352,21,spine-year,openalex
-2016-12-31,construct,ox_second_language_learning,Second Language Learning,2161,2164,0.014713392,0.01284113,0.001872262,22,spine-year,openalex
-2016-12-31,construct,ox_multilingualism,Multilingualism,2082,1793,0.014175512,0.010639624,0.003535889,23,spine-year,openalex
-2016-12-31,construct,ox_morphology,Morphology,1998,1987,0.013603589,0.011790815,0.001812774,24,spine-year,openalex
-2016-12-31,construct,ox_semantics,Semantics,1979,2028,0.013474226,0.012034109,0.001440118,25,spine-year,openalex
-2016-12-31,construct,ox_syntax,Syntax,1917,1744,0.013052093,0.010348859,0.002703234,26,spine-year,openalex
-2016-12-31,construct,ox_language_attitudes,Language Attitudes,1915,1736,0.013038475,0.010301387,0.002737089,27,spine-year,openalex
-2016-12-31,construct,language_policy,Language policy,1858,1797,0.012650385,0.010663359,0.001987026,28,spine-year,curated
-2016-12-31,construct,ox_learning_strategies,Learning Strategies,1850,1603,0.012595916,0.009512168,0.003083749,29,spine-year,openalex
-2016-12-31,construct,ox_language_acquisition,Language Acquisition,1776,1881,0.01209208,0.011161814,0.000930266,30,spine-year,openalex
-2016-12-31,construct,focus_on_form,Focus on form,1747,1665,0.01189463,0.009880074,0.002014556,31,spine-year,curated
-2016-12-31,construct,ox_sociolinguistics,Sociolinguistics,1710,1562,0.011642712,0.009268875,0.002373837,32,spine-year,openalex
-2016-12-31,construct,ox_ideology,Ideology,1696,1600,0.011547391,0.009494366,0.002053026,33,spine-year,openalex
-2016-12-31,construct,world_englishes,World Englishes,1618,1585,0.01101632,0.009405356,0.001610964,34,spine-year,curated
-2016-12-31,construct,ox_structuralism,Structuralism,1564,1611,0.010648656,0.009559639,0.001089016,35,spine-year,openalex
-2016-12-31,construct,ox_terminology,Terminology,1530,1417,0.010417163,0.008408448,0.002008716,36,spine-year,openalex
-2016-12-31,construct,ox_cultural_translation,Cultural Translation,1501,1504,0.010219714,0.008924704,0.00129501,37,spine-year,openalex
-2016-12-31,construct,ox_power,Power,1482,1410,0.01009035,0.00836691,0.00172344,38,spine-year,openalex
-2016-12-31,construct,ox_foreign_language_education,Foreign Language Education,1413,1286,0.009620557,0.007631096,0.00198946,39,spine-year,openalex
-2016-12-31,construct,ox_language_learning_strategies,Language Learning Strategies,1368,1184,0.009314169,0.007025831,0.002288339,40,spine-year,openalex
-2016-12-31,construct,ox_language_variation,Language Variation,1290,1162,0.008783098,0.006895283,0.001887815,41,spine-year,openalex
-2016-12-31,construct,ox_social_communication,Social Communication,1245,1214,0.008476711,0.00720385,0.001272861,42,spine-year,openalex
-2016-12-31,construct,ox_social_interaction,Social Interaction,1185,1049,0.008068195,0.006224744,0.001843451,43,spine-year,openalex
-2016-12-31,construct,ox_literature_analysis,Literature Analysis,1140,1205,0.007761808,0.007150444,0.000611364,44,spine-year,openalex
-2016-12-31,construct,ox_language_contact,Language Contact,1110,1097,0.00755755,0.006509574,0.001047975,45,spine-year,openalex
-2016-12-31,construct,ox_language_ideologies,Language Ideologies,1095,1006,0.007455421,0.005969582,0.001485838,46,spine-year,openalex
-2016-12-31,construct,language_ideology,Language ideology,1095,1006,0.007455421,0.005969582,0.001485838,47,spine-year,curated
-2016-12-31,construct,ox_literary_translation,Literary Translation,1069,963,0.007278397,0.005714421,0.001563976,48,spine-year,openalex
-2016-12-31,construct,ox_second_language_acquisition,Second Language Acquisition,987,1015,0.006720092,0.006022988,0.000697103,49,spine-year,openalex
-2016-12-31,construct,ox_political_discourse,Political Discourse,984,939,0.006699666,0.005572006,0.00112766,50,spine-year,openalex
-2016-12-31,construct,ox_conversation_analysis,Conversation Analysis,961,976,0.006543068,0.005791563,0.000751505,51,spine-year,openalex
-2016-12-31,construct,ox_linguistic_identity,Linguistic Identity,945,842,0.00643413,0.00499641,0.00143772,52,spine-year,openalex
-2016-12-31,construct,ox_text_linguistics,Text Linguistics,837,821,0.005698801,0.004871796,0.000827005,53,spine-year,openalex
-2016-12-31,construct,ox_language_diversity,Language Diversity,821,715,0.005589863,0.004242795,0.001347069,54,spine-year,openalex
-2016-12-31,construct,ox_social_meaning,Social Meaning,811,809,0.005521777,0.004800589,0.000721189,55,spine-year,openalex
-2016-12-31,construct,second_language_writing,Second language writing,809,746,0.00550816,0.004426748,0.001081412,56,spine-year,curated
-2016-12-31,construct,ox_vocabulary_learning,Vocabulary Learning,758,713,0.005160921,0.004230927,0.000929995,57,spine-year,openalex
-2016-12-31,construct,ox_lexicography,Lexicography,726,685,0.004943046,0.004064775,0.000878271,58,spine-year,openalex
-2016-12-31,construct,ox_bilingual_education,Bilingual Education,716,612,0.00487496,0.003631595,0.001243365,59,spine-year,openalex
-2016-12-31,construct,ox_linguistic_competence,Linguistic Competence,713,590,0.004854534,0.003501047,0.001353487,60,spine-year,openalex
-2016-12-31,construct,critical_discourse_analysis,Critical discourse analysis,696,671,0.004738788,0.0039817,0.000757088,61,spine-year,curated
-2016-12-31,construct,multimodality,Multimodality,686,741,0.004670702,0.004397078,0.000273624,62,spine-year,curated
-2016-12-31,construct,ox_typology,typology,684,629,0.004657085,0.003732473,0.000924612,63,spine-year,openalex
-2016-12-31,construct,ox_ethnography,Ethnography,680,625,0.00462985,0.003708737,0.000921114,64,spine-year,openalex
-2016-12-31,construct,heritage_language,Heritage language,662,550,0.004507295,0.003263688,0.001243607,65,spine-year,curated
-2016-12-31,construct,ox_minority_languages,Minority Languages,639,579,0.004350698,0.003435774,0.000914924,66,spine-year,openalex
-2016-12-31,construct,ox_indexicality,Indexicality,626,828,0.004262186,0.004913334,-0.000651149,67,spine-year,openalex
-2016-12-31,construct,ox_etymology,Etymology,614,591,0.004180482,0.003506981,0.000673501,68,spine-year,openalex
-2016-12-31,construct,ox_textual_analysis,Textual Analysis,610,568,0.004153248,0.0033705,0.000782748,69,spine-year,openalex
-2016-12-31,construct,usage_based,Usage-based approaches,606,561,0.004126014,0.003328962,0.000797052,70,spine-year,curated
-2016-12-31,construct,codeswitching,Code-switching,599,546,0.004078353,0.003239952,0.000838401,71,spine-year,curated
-2016-12-31,construct,ox_media_discourse,Media Discourse,599,600,0.004078353,0.003560387,0.000517966,72,spine-year,openalex
-2016-12-31,construct,ox_semiotics,Semiotics,596,595,0.004057928,0.003530717,0.00052721,73,spine-year,openalex
-2016-12-31,construct,ox_semantic_changes,Semantic Changes,592,588,0.004030693,0.003489179,0.000541514,74,spine-year,openalex
-2016-12-31,construct,ox_cognitive_linguistics,Cognitive Linguistics,579,600,0.003942181,0.003560387,0.000381794,75,spine-year,openalex
-2016-12-31,construct,ox_phraseology,Phraseology,579,697,0.003942181,0.004135983,-0.000193802,76,spine-year,openalex
-2016-12-31,construct,corpus_linguistics,Corpus linguistics,549,628,0.003737923,0.003726539,1.1385e-05,77,spine-year,curated
-2016-12-31,construct,ox_narrative_analysis,Narrative Analysis,545,502,0.003710689,0.002978857,0.000731832,78,spine-year,openalex
-2016-12-31,construct,ox_construction_grammar,Construction Grammar,517,494,0.003520048,0.002931385,0.000588663,79,spine-year,openalex
-2016-12-31,construct,ox_linguistic_diversity,Linguistic Diversity,514,447,0.003499622,0.002652488,0.000847134,80,spine-year,openalex
-2016-12-31,construct,ox_language_anxiety,Language Anxiety,506,418,0.003445153,0.002480403,0.00096475,81,spine-year,openalex
-2016-12-31,construct,ox_verb_morphology,Verb Morphology,501,474,0.00341111,0.002812706,0.000598404,82,spine-year,openalex
-2016-12-31,construct,mixed_methods,Mixed methods,496,406,0.003377067,0.002409195,0.000967872,83,spine-year,curated
-2016-12-31,construct,ox_interdisciplinary,Interdisciplinary,473,482,0.003220469,0.002860178,0.000360292,84,spine-year,openalex
-2016-12-31,construct,ox_accent,Accent,461,383,0.003138766,0.002272714,0.000866052,85,spine-year,openalex
-2016-12-31,construct,task_based,Task-based language teaching,457,431,0.003111532,0.002557545,0.000553987,86,spine-year,curated
-2016-12-31,construct,ox_german_as_a_foreign_language,German as a Foreign Language,423,323,0.002880039,0.001916675,0.000963364,87,spine-year,openalex
-2016-12-31,construct,ox_language_evolution,Language Evolution,420,486,0.002859613,0.002883914,-2.43e-05,88,spine-year,openalex
-2016-12-31,construct,ox_intercultural_communication,Intercultural Communication,411,401,0.002798336,0.002379525,0.000418811,89,spine-year,openalex
-2016-12-31,construct,positioning_theory,Positioning theory,409,375,0.002784719,0.002225242,0.000559477,90,spine-year,curated
-2016-12-31,construct,ox_historical_linguistics,Historical Linguistics,402,485,0.002737059,0.00287798,-0.000140921,91,spine-year,openalex
-2016-12-31,construct,ox_lexical_semantics,Lexical Semantics,401,450,0.00273025,0.00267029,5.996e-05,92,spine-year,openalex
-2016-12-31,construct,ox_language_typology,Language Typology,396,366,0.002696207,0.002171836,0.000524371,93,spine-year,openalex
-2016-12-31,construct,ox_literary_theory,Literary Theory,396,323,0.002696207,0.001916675,0.000779532,94,spine-year,openalex
-2016-12-31,construct,ox_lingua_franca_english,Lingua Franca English,391,354,0.002662164,0.002100628,0.000561536,95,spine-year,openalex
-2016-12-31,construct,ox_subtitling,Subtitling,389,305,0.002648547,0.001809863,0.000838683,96,spine-year,openalex
-2016-12-31,construct,ox_semantic_relations,Semantic Relations,377,390,0.002566843,0.002314252,0.000252592,97,spine-year,openalex
-2016-12-31,construct,ox_specialized_language,Specialized Language,374,301,0.002546418,0.001786128,0.00076029,98,spine-year,openalex
-2016-12-31,construct,intercultural_competence,Intercultural competence,367,391,0.002498757,0.002320186,0.000178572,99,spine-year,curated
-2016-12-31,construct,ox_lexical_influence,Lexical Influence,366,362,0.002491949,0.0021481,0.000343849,100,spine-year,openalex
-2016-12-31,construct,ox_identity_construction,Identity Construction,362,354,0.002464714,0.002100628,0.000364086,101,spine-year,openalex
-2016-12-31,construct,linguistic_landscape,Linguistic landscape,358,218,0.00243748,0.001293607,0.001143873,102,spine-year,curated
-2016-12-31,construct,ox_humanities,Humanities,342,310,0.002328542,0.001839533,0.000489009,103,spine-year,openalex
-2016-12-31,construct,clil,CLIL,338,279,0.002301308,0.00165558,0.000645728,104,spine-year,curated
-2016-12-31,construct,emi,English-medium instruction,338,316,0.002301308,0.001875137,0.000426171,105,spine-year,curated
-2016-12-31,construct,learner_identity,Learner identity,335,283,0.002280882,0.001679316,0.000601566,106,spine-year,curated
-2016-12-31,construct,ox_politeness_strategies,Politeness Strategies,329,359,0.002240031,0.002130298,0.000109732,107,spine-year,openalex
-2016-12-31,construct,teacher_identity,Language teacher identity,327,363,0.002226413,0.002154034,7.2379e-05,108,spine-year,curated
-2016-12-31,construct,ox_interactional_linguistics,Interactional Linguistics,324,308,0.002205987,0.001827665,0.000378322,109,spine-year,openalex
-2016-12-31,construct,ox_standardization_of_language,Standardization of Language,322,331,0.00219237,0.001964147,0.000228223,110,spine-year,openalex
-2016-12-31,construct,ox_neologisms,Neologisms,319,306,0.002171944,0.001815797,0.000356147,111,spine-year,openalex
-2016-12-31,construct,ox_philology,Philology,316,318,0.002151519,0.001887005,0.000264513,112,spine-year,openalex
-2016-12-31,construct,corrective_feedback,Corrective feedback,311,247,0.002117476,0.001465693,0.000651783,113,spine-year,curated
-2016-12-31,construct,ox_sociolinguistic_variation,Sociolinguistic Variation,307,262,0.002090241,0.001554702,0.000535539,114,spine-year,openalex
-2016-12-31,construct,study_abroad,Study abroad,301,297,0.00204939,0.001762392,0.000286998,115,spine-year,curated
-2016-12-31,construct,ox_cognitive_grammar,Cognitive Grammar,294,243,0.002001729,0.001441957,0.000559773,116,spine-year,openalex
-2016-12-31,construct,ox_indo_european,Indo-European,286,366,0.001947261,0.002171836,-0.000224576,117,spine-year,openalex
-2016-12-31,construct,ox_l2_motivation,L2 Motivation,276,273,0.001879175,0.001619976,0.000259198,118,spine-year,openalex
-2016-12-31,construct,ox_media_influence,Media Influence,272,236,0.00185194,0.001400419,0.000451521,119,spine-year,openalex
-2016-12-31,construct,ox_youth_language,Youth Language,269,229,0.001831514,0.001358881,0.000472633,120,spine-year,openalex
-2016-12-31,construct,ox_saussure,Saussure,255,179,0.001736194,0.001062182,0.000674012,121,spine-year,openalex
-2016-12-31,construct,pragmatic_competence,Pragmatic competence,246,212,0.001674916,0.001258003,0.000416913,122,spine-year,curated
-2016-12-31,construct,ox_turkic,Turkic,240,287,0.001634065,0.001703052,-6.8987e-05,123,spine-year,openalex
-2016-12-31,construct,translanguaging,Translanguaging,231,139,0.001572787,0.000824823,0.000747964,124,spine-year,curated
-2016-12-31,construct,ox_cross_cultural_communication,Cross-Cultural Communication,224,277,0.001525127,0.001643712,-0.000118585,125,spine-year,openalex
-2016-12-31,construct,ox_speech_perception,Speech Perception,224,222,0.001525127,0.001317343,0.000207784,126,spine-year,openalex
-2016-12-31,construct,ox_translator_competence,Translator Competence,221,136,0.001504701,0.000807021,0.00069768,127,spine-year,openalex
-2016-12-31,construct,ox_turn_taking,Turn-Taking,221,224,0.001504701,0.001329211,0.00017549,128,spine-year,openalex
-2016-12-31,construct,ox_audiovisual_translation,Audiovisual Translation,214,154,0.001457041,0.000913833,0.000543208,129,spine-year,openalex
-2016-12-31,construct,ox_ontologies,Ontologies,214,218,0.001457041,0.001293607,0.000163434,130,spine-year,openalex
-2016-12-31,construct,ox_task_based_instruction,Task-based Instruction,213,213,0.001450233,0.001263937,0.000186295,131,spine-year,openalex
-2016-12-31,construct,ox_language_rights,Language Rights,211,186,0.001436615,0.00110372,0.000332895,132,spine-year,openalex
-2016-12-31,construct,ox_politeness_theory,Politeness Theory,210,218,0.001429807,0.001293607,0.000136199,133,spine-year,openalex
-2016-12-31,construct,language_revitalization,Language revitalization,204,235,0.001388955,0.001394485,-5.53e-06,134,spine-year,curated
-2016-12-31,construct,ox_literary_tradition,Literary Tradition,189,149,0.001286826,0.000884163,0.000402663,135,spine-year,openalex
-2016-12-31,construct,ox_linguistic_borrowing,Linguistic Borrowing,184,152,0.001252783,0.000901965,0.000350818,136,spine-year,openalex
-2016-12-31,construct,machine_translation,Machine translation,182,159,0.001239166,0.000943503,0.000295663,137,spine-year,curated
-2016-12-31,construct,sociocultural_theory,Sociocultural theory,176,166,0.001198314,0.00098504,0.000213274,138,spine-year,curated
-2016-12-31,construct,ox_dialectology,Dialectology,175,129,0.001191506,0.000765483,0.000426022,139,spine-year,openalex
-2016-12-31,construct,ox_role_play_techniques,Role Play Techniques,175,152,0.001191506,0.000901965,0.000289541,140,spine-year,openalex
-2016-12-31,construct,large_language_models,Large language models,172,148,0.00117108,0.000878229,0.000292851,141,spine-year,curated
-2016-12-31,construct,ox_historical_phonology,Historical Phonology,161,155,0.001096185,0.000919767,0.000176418,142,spine-year,openalex
-2016-12-31,construct,intelligibility,Intelligibility,161,133,0.001096185,0.000789219,0.000306966,143,spine-year,curated
-2016-12-31,construct,ox_multidimensionality,Multidimensionality,158,163,0.001075759,0.000967239,0.000108521,144,spine-year,openalex
-2016-12-31,construct,learner_engagement,Learner engagement,156,140,0.001062142,0.000830757,0.000231385,145,spine-year,curated
-2016-12-31,construct,ox_multimodal_communication,Multimodal Communication,152,221,0.001034908,0.001311409,-0.000276502,146,spine-year,openalex
-2016-12-31,construct,ox_ethnolinguistics,Ethnolinguistics,141,135,0.000960013,0.000801087,0.000158926,147,spine-year,openalex
-2016-12-31,construct,ox_knowledge_representation,Knowledge Representation,135,132,0.000919161,0.000783285,0.000135876,148,spine-year,openalex
-2016-12-31,construct,vocabulary_acquisition,Vocabulary acquisition,134,106,0.000912353,0.000629002,0.000283351,149,spine-year,curated
-2016-12-31,construct,willingness_to_communicate,Willingness to communicate,132,106,0.000898736,0.000629002,0.000269734,150,spine-year,curated
-2016-12-31,construct,ox_stereotype_analysis,Stereotype Analysis,125,120,0.000851075,0.000712077,0.000138998,151,spine-year,openalex
-2016-12-31,construct,ox_universal_grammar,Universal Grammar,124,132,0.000844267,0.000783285,6.0982e-05,152,spine-year,openalex
-2016-12-31,construct,ox_humboldt,Humboldt,122,67,0.00083065,0.000397577,0.000433073,153,spine-year,openalex
-2016-12-31,construct,ox_nationalism,Nationalism,120,96,0.000817032,0.000569662,0.00024737,154,spine-year,openalex
-2016-12-31,construct,ox_sociology_of_translation,Sociology of Translation,115,76,0.000782989,0.000450982,0.000332007,155,spine-year,openalex
-2016-12-31,construct,ox_anglicisms,Anglicisms,113,128,0.000769372,0.000759549,9.823e-06,156,spine-year,openalex
-2016-12-31,construct,meta_analysis,Meta-analysis,110,147,0.000748946,0.000872295,-0.000123348,157,spine-year,curated
-2016-12-31,construct,ox_teacher_cognition,Teacher Cognition,108,121,0.000735329,0.000718011,1.7318e-05,158,spine-year,openalex
-2016-12-31,construct,ox_audio_description,Audio Description,107,85,0.000728521,0.000504388,0.000224132,159,spine-year,openalex
-2016-12-31,construct,written_corrective_feedback,Written corrective feedback,107,89,0.000728521,0.000528124,0.000200396,160,spine-year,curated
-2016-12-31,construct,ox_occitan,Occitan,105,110,0.000714903,0.000652738,6.2166e-05,161,spine-year,openalex
-2016-12-31,construct,ox_captioning,Captioning,97,105,0.000660435,0.000623068,3.7367e-05,162,spine-year,openalex
-2016-12-31,construct,ox_diglossia,Diglossia,97,81,0.000660435,0.000480652,0.000179782,163,spine-year,openalex
-2016-12-31,construct,ox_semitic_languages,Semitic Languages,93,61,0.0006332,0.000361973,0.000271227,164,spine-year,openalex
-2016-12-31,construct,ox_social_justice,Social Justice,93,69,0.0006332,0.000409445,0.000223756,165,spine-year,openalex
-2016-12-31,construct,ox_racism,Racism,89,69,0.000605966,0.000409445,0.000196521,166,spine-year,openalex
-2016-12-31,construct,replication_study,Replication study,89,93,0.000605966,0.00055186,5.4106e-05,167,spine-year,curated
-2016-12-31,construct,eye_tracking,Eye-tracking,84,80,0.000571923,0.000474718,9.7204e-05,168,spine-year,curated
-2016-12-31,construct,language_aptitude,Language aptitude,80,84,0.000544688,0.000498454,4.6234e-05,169,spine-year,curated
-2016-12-31,construct,ox_textual_criticism,Textual Criticism,78,66,0.000531071,0.000391643,0.000139428,170,spine-year,openalex
-2016-12-31,construct,ox_troubadours,Troubadours,76,80,0.000517454,0.000474718,4.2736e-05,171,spine-year,openalex
-2016-12-31,construct,ox_social_movements,Social Movements,72,58,0.000490219,0.000344171,0.000146049,172,spine-year,openalex
-2016-12-31,construct,ox_historiography,Historiography,71,44,0.000483411,0.000261095,0.000222316,173,spine-year,openalex
-2016-12-31,construct,ox_proto_indo_european,Proto-Indo-European,71,102,0.000483411,0.000605266,-0.000121855,174,spine-year,openalex
-2016-12-31,construct,ox_health_communication,Health Communication,67,86,0.000456176,0.000510322,-5.4146e-05,175,spine-year,openalex
-2016-12-31,construct,washback,Washback,66,57,0.000449368,0.000338237,0.000111131,176,spine-year,curated
-2016-12-31,construct,ox_heritage_language_maintenance,Heritage Language Maintenance,65,60,0.000442559,0.000356039,8.6521e-05,177,spine-year,openalex
-2016-12-31,construct,ideal_l2_self,Ideal L2 self,59,54,0.000401708,0.000320435,8.1273e-05,178,spine-year,curated
-2016-12-31,construct,complex_dynamic_systems,Complex dynamic systems,58,48,0.000394899,0.000284831,0.000110068,179,spine-year,curated
-2016-12-31,construct,narrative_inquiry,Narrative inquiry,58,47,0.000394899,0.000278897,0.000116002,180,spine-year,curated
-2016-12-31,construct,post_editing,Post-editing,57,60,0.00038809,0.000356039,3.2052e-05,181,spine-year,curated
-2016-12-31,construct,ox_multimedia_learning,Multimedia Learning,53,52,0.000360856,0.000308567,5.2289e-05,182,spine-year,openalex
-2016-12-31,construct,comprehensible_input,Comprehensible input,51,43,0.000347239,0.000255161,9.2078e-05,183,spine-year,curated
-2016-12-31,construct,ox_interlanguage_development,Interlanguage Development,49,47,0.000333622,0.000278897,5.4725e-05,184,spine-year,openalex
-2016-12-31,construct,ox_medieval_literature,Medieval Literature,48,62,0.000326813,0.000367907,-4.1094e-05,185,spine-year,openalex
-2016-12-31,construct,superdiversity,Superdiversity,45,49,0.000306387,0.000290765,1.5622e-05,186,spine-year,curated
-2016-12-31,construct,formulaic_language,Formulaic language,42,65,0.000285961,0.000385709,-9.9747e-05,187,spine-year,curated
-2016-12-31,construct,ox_migration_and_integration,Migration and Integration,41,30,0.000279153,0.000178019,0.000101133,188,spine-year,openalex
-2016-12-31,construct,data_driven_learning,Data-driven learning,40,36,0.000272344,0.000213623,5.8721e-05,189,spine-year,curated
-2016-12-31,construct,ox_medieval_europe,Medieval Europe,37,24,0.000251918,0.000142415,0.000109503,190,spine-year,openalex
-2016-12-31,construct,ox_scalar_implicature,Scalar Implicature,37,29,0.000251918,0.000172085,7.9833e-05,191,spine-year,openalex
-2016-12-31,construct,dynamic_assessment,Dynamic assessment,35,41,0.000238301,0.000243293,-4.992e-06,192,spine-year,curated
-2016-12-31,construct,ox_linguistic_historiography,Linguistic Historiography,34,23,0.000231493,0.000136482,9.5011e-05,193,spine-year,openalex
-2016-12-31,construct,ox_jesuits,Jesuits,32,41,0.000217875,0.000243293,-2.5418e-05,194,spine-year,openalex
-2016-12-31,construct,ox_middle_eastern_languages,Middle Eastern Languages,32,23,0.000217875,0.000136482,8.1394e-05,195,spine-year,openalex
-2016-12-31,construct,ox_pragmatic_borrowing,Pragmatic Borrowing,28,18,0.000190641,0.000106812,8.3829e-05,196,spine-year,openalex
-2016-12-31,construct,ox_urban_linguistics,Urban Linguistics,23,27,0.000156598,0.000160217,-3.62e-06,197,spine-year,openalex
-2016-12-31,construct,ox_hispanic_linguistics,Hispanic Linguistics,21,24,0.000142981,0.000142415,5.65e-07,198,spine-year,openalex
-2016-12-31,construct,ox_missionary_linguistics,Missionary Linguistics,21,25,0.000142981,0.000148349,-5.369e-06,199,spine-year,openalex
-2016-12-31,construct,ox_innovation_management,Innovation Management,20,10,0.000136172,5.934e-05,7.6832e-05,200,spine-year,openalex
-2016-12-31,construct,automated_writing_evaluation,Automated writing evaluation,19,15,0.000129363,8.901e-05,4.0354e-05,201,spine-year,curated
-2016-12-31,construct,ox_neo_aramaic_dialects,Neo-Aramaic Dialects,16,19,0.000108938,0.000112746,-3.808e-06,202,spine-year,openalex
-2016-12-31,construct,ox_oral_epics,oral epics,10,13,6.8086e-05,7.7142e-05,-9.056e-06,203,spine-year,openalex
-2016-12-31,construct,raciolinguistics,Raciolinguistics,6,2,4.0852e-05,1.1868e-05,2.8984e-05,204,spine-year,curated
-2016-12-31,construct,duolingo,Duolingo,3,1,2.0426e-05,5.934e-06,1.4492e-05,205,spine-year,curated
-2016-12-31,construct,mall,Mobile-assisted language learning,3,5,2.0426e-05,2.967e-05,-9.244e-06,206,spine-year,curated
-2016-12-31,construct,chatgpt,ChatGPT,0,3,0.0,1.7802e-05,-1.7802e-05,207,spine-year,curated
+2016-12-31,field_total,ALL,All linguistics (union),148216,170231,1.0,1.0,0.0,0,spine-year,
+2016-12-31,construct,ox_language_studies,Language Studies,15975,14990,0.107781886,0.088056817,0.019725069,1,spine-year,openalex
+2016-12-31,construct,ox_language_learning,Language Learning,7938,7414,0.053556971,0.043552584,0.010004386,2,spine-year,openalex
+2016-12-31,construct,ox_language_teaching,Language Teaching,7499,7044,0.050595077,0.041379067,0.00921601,3,spine-year,openalex
+2016-12-31,construct,ox_learners,Learners,7227,6949,0.048759918,0.040821002,0.007938916,4,spine-year,openalex
+2016-12-31,construct,ox_meaning,Meaning,6569,6697,0.044320451,0.039340661,0.004979791,5,spine-year,openalex
+2016-12-31,construct,ox_corpus,Corpus,5865,5435,0.039570627,0.031927205,0.007643422,6,spine-year,openalex
+2016-12-31,construct,ox_language_education,Language Education,4964,4716,0.033491661,0.027703532,0.005788129,7,spine-year,openalex
+2016-12-31,construct,ox_grammar,Grammar,4263,4080,0.028762077,0.023967432,0.004794644,8,spine-year,openalex
+2016-12-31,construct,ox_language_change,Language Change,3871,3689,0.026117288,0.021670554,0.004446735,9,spine-year,openalex
+2016-12-31,construct,ox_grammaticalization,Grammaticalization,3703,3598,0.024983807,0.021135986,0.003847822,10,spine-year,openalex
+2016-12-31,construct,ox_discourse_study,Discourse Study,3307,3208,0.022312031,0.018844981,0.00346705,11,spine-year,openalex
+2016-12-31,construct,ox_discourse_analysis,Discourse Analysis,3188,3166,0.021509149,0.018598258,0.002910891,12,spine-year,openalex
+2016-12-31,construct,ox_pragmatics,Pragmatics,3125,3159,0.021084093,0.018557137,0.002526956,13,spine-year,openalex
+2016-12-31,construct,ox_teaching_methods,Teaching Methods,2698,2544,0.018203163,0.014944399,0.003258764,14,spine-year,openalex
+2016-12-31,construct,ox_pedagogy,Pedagogy,2591,2426,0.017481244,0.014251223,0.00323002,15,spine-year,openalex
+2016-12-31,construct,ox_perception,Perception,2427,2356,0.01637475,0.013840017,0.002534733,16,spine-year,openalex
+2016-12-31,construct,ox_dialects,Dialects,2411,2450,0.0162668,0.014392208,0.001874592,17,spine-year,openalex
+2016-12-31,construct,ox_dictionaries,Dictionaries,2403,2346,0.016212825,0.013781274,0.002431551,18,spine-year,openalex
+2016-12-31,construct,ox_bilingual,Bilingual,2365,2114,0.015956442,0.01241842,0.003538022,19,spine-year,openalex
+2016-12-31,construct,ox_bilingualism,Bilingualism,2365,2114,0.015956442,0.01241842,0.003538022,20,spine-year,openalex
+2016-12-31,construct,ox_usage,Usage,2185,2194,0.014741998,0.012888369,0.001853629,21,spine-year,openalex
+2016-12-31,construct,ox_second_language_learning,Second Language Learning,2161,2173,0.014580072,0.012765008,0.001815065,22,spine-year,openalex
+2016-12-31,construct,ox_multilingualism,Multilingualism,2098,1818,0.014155017,0.010679606,0.003475411,23,spine-year,openalex
+2016-12-31,construct,ox_morphology,Morphology,2031,2015,0.013702974,0.011836857,0.001866117,24,spine-year,openalex
+2016-12-31,construct,ox_semantics,Semantics,2006,2058,0.013534301,0.012089455,0.001444846,25,spine-year,openalex
+2016-12-31,construct,ox_syntax,Syntax,1948,1766,0.013142981,0.010374139,0.002768842,26,spine-year,openalex
+2016-12-31,construct,ox_language_attitudes,Language Attitudes,1933,1765,0.013041777,0.010368264,0.002673513,27,spine-year,openalex
+2016-12-31,construct,language_policy,Language policy,1872,1809,0.012630215,0.010626737,0.002003479,28,spine-year,curated
+2016-12-31,construct,ox_learning_strategies,Learning Strategies,1856,1628,0.012522265,0.009563476,0.002958789,29,spine-year,openalex
+2016-12-31,construct,ox_language_acquisition,Language Acquisition,1794,1900,0.012103956,0.011161304,0.000942652,30,spine-year,openalex
+2016-12-31,construct,focus_on_form,Focus on form,1762,1685,0.011888055,0.009898315,0.001989741,31,spine-year,curated
+2016-12-31,construct,ox_sociolinguistics,Sociolinguistics,1734,1592,0.011699142,0.009351998,0.002347144,32,spine-year,openalex
+2016-12-31,construct,ox_ideology,Ideology,1713,1624,0.011557457,0.009539978,0.002017479,33,spine-year,openalex
+2016-12-31,construct,world_englishes,World Englishes,1631,1598,0.01100421,0.009387244,0.001616966,34,spine-year,curated
+2016-12-31,construct,ox_structuralism,Structuralism,1590,1625,0.010727587,0.009545852,0.001181734,35,spine-year,openalex
+2016-12-31,construct,ox_terminology,Terminology,1553,1433,0.010477951,0.008417973,0.002059978,36,spine-year,openalex
+2016-12-31,construct,ox_cultural_translation,Cultural Translation,1506,1513,0.010160846,0.008887923,0.001272923,37,spine-year,openalex
+2016-12-31,construct,ox_power,Power,1493,1437,0.010073137,0.008441471,0.001631666,38,spine-year,openalex
+2016-12-31,construct,ox_foreign_language_education,Foreign Language Education,1431,1295,0.009654828,0.00760731,0.002047518,39,spine-year,openalex
+2016-12-31,construct,ox_language_learning_strategies,Language Learning Strategies,1375,1209,0.009277001,0.007102114,0.002174887,40,spine-year,openalex
+2016-12-31,construct,ox_language_variation,Language Variation,1305,1173,0.008804717,0.006890637,0.001914081,41,spine-year,openalex
+2016-12-31,construct,ox_social_communication,Social Communication,1268,1267,0.008555082,0.007442828,0.001112254,42,spine-year,openalex
+2016-12-31,construct,ox_social_interaction,Social Interaction,1208,1134,0.008150267,0.006661536,0.001488731,43,spine-year,openalex
+2016-12-31,construct,ox_literature_analysis,Literature Analysis,1156,1212,0.007799428,0.007119737,0.000679691,44,spine-year,openalex
+2016-12-31,construct,ox_language_contact,Language Contact,1133,1112,0.007644249,0.0065323,0.001111949,45,spine-year,openalex
+2016-12-31,construct,ox_language_ideologies,Language Ideologies,1107,1020,0.007468829,0.005991858,0.001476971,46,spine-year,openalex
+2016-12-31,construct,language_ideology,Language ideology,1107,1020,0.007468829,0.005991858,0.001476971,47,spine-year,curated
+2016-12-31,construct,ox_literary_translation,Literary Translation,1069,971,0.007212447,0.005704014,0.001508433,48,spine-year,openalex
+2016-12-31,construct,ox_political_discourse,Political Discourse,1001,957,0.006753657,0.005621773,0.001131884,49,spine-year,openalex
+2016-12-31,construct,ox_second_language_acquisition,Second Language Acquisition,991,1022,0.006686188,0.006003607,0.000682581,50,spine-year,openalex
+2016-12-31,construct,ox_conversation_analysis,Conversation Analysis,976,997,0.006584984,0.005856748,0.000728236,51,spine-year,openalex
+2016-12-31,construct,ox_linguistic_identity,Linguistic Identity,961,857,0.00648378,0.005034336,0.001449445,52,spine-year,openalex
+2016-12-31,construct,ox_text_linguistics,Text Linguistics,837,831,0.005647164,0.004881602,0.000765562,53,spine-year,openalex
+2016-12-31,construct,ox_language_diversity,Language Diversity,826,726,0.005572948,0.004264793,0.001308154,54,spine-year,openalex
+2016-12-31,construct,ox_social_meaning,Social Meaning,817,831,0.005512225,0.004881602,0.000630623,55,spine-year,openalex
+2016-12-31,construct,second_language_writing,Second language writing,810,747,0.005464997,0.004388155,0.001076842,56,spine-year,curated
+2016-12-31,construct,ox_vocabulary_learning,Vocabulary Learning,761,715,0.005134398,0.004200175,0.000934223,57,spine-year,openalex
+2016-12-31,construct,ox_lexicography,Lexicography,738,690,0.00497922,0.004053316,0.000925904,58,spine-year,openalex
+2016-12-31,construct,ox_linguistic_competence,Linguistic Competence,721,594,0.004864522,0.003489376,0.001375146,59,spine-year,openalex
+2016-12-31,construct,ox_bilingual_education,Bilingual Education,719,615,0.004851028,0.003612738,0.00123829,60,spine-year,openalex
+2016-12-31,construct,critical_discourse_analysis,Critical discourse analysis,704,686,0.004749825,0.004029818,0.000720006,61,spine-year,curated
+2016-12-31,construct,multimodality,Multimodality,692,749,0.004668862,0.004399904,0.000268958,62,spine-year,curated
+2016-12-31,construct,ox_typology,typology,689,639,0.004648621,0.003753723,0.000894898,63,spine-year,openalex
+2016-12-31,construct,ox_ethnography,Ethnography,685,639,0.004621633,0.003753723,0.00086791,64,spine-year,openalex
+2016-12-31,construct,heritage_language,Heritage language,667,558,0.004500189,0.003277899,0.00122229,65,spine-year,curated
+2016-12-31,construct,ox_minority_languages,Minority Languages,652,584,0.004398985,0.003430632,0.000968353,66,spine-year,openalex
+2016-12-31,construct,ox_indexicality,Indexicality,632,837,0.004264047,0.004916848,-0.000652801,67,spine-year,openalex
+2016-12-31,construct,ox_etymology,Etymology,626,596,0.004223566,0.003501125,0.000722441,68,spine-year,openalex
+2016-12-31,construct,usage_based,Usage-based approaches,613,571,0.004135856,0.003354266,0.00078159,69,spine-year,curated
+2016-12-31,construct,ox_textual_analysis,Textual Analysis,611,574,0.004122362,0.003371889,0.000750473,70,spine-year,openalex
+2016-12-31,construct,ox_media_discourse,Media Discourse,607,611,0.004095374,0.003589241,0.000506134,71,spine-year,openalex
+2016-12-31,construct,codeswitching,Code-switching,605,555,0.00408188,0.003260276,0.000821605,72,spine-year,curated
+2016-12-31,construct,ox_semiotics,Semiotics,600,602,0.004048146,0.003536371,0.000511775,73,spine-year,openalex
+2016-12-31,construct,ox_semantic_changes,Semantic Changes,598,592,0.004034652,0.003477627,0.000557025,74,spine-year,openalex
+2016-12-31,construct,ox_cognitive_linguistics,Cognitive Linguistics,586,608,0.003953689,0.003571617,0.000382072,75,spine-year,openalex
+2016-12-31,construct,ox_phraseology,Phraseology,579,709,0.003906461,0.004164929,-0.000258468,76,spine-year,openalex
+2016-12-31,construct,corpus_linguistics,Corpus linguistics,551,640,0.003717547,0.003759597,-4.205e-05,77,spine-year,curated
+2016-12-31,construct,ox_narrative_analysis,Narrative Analysis,547,507,0.00369056,0.002978306,0.000712254,78,spine-year,openalex
+2016-12-31,construct,ox_construction_grammar,Construction Grammar,519,504,0.003501646,0.002960683,0.000540963,79,spine-year,openalex
+2016-12-31,construct,ox_linguistic_diversity,Linguistic Diversity,518,455,0.003494899,0.002672839,0.000822061,80,spine-year,openalex
+2016-12-31,construct,ox_verb_morphology,Verb Morphology,518,479,0.003494899,0.002813824,0.000681076,81,spine-year,openalex
+2016-12-31,construct,ox_language_anxiety,Language Anxiety,509,420,0.003434177,0.002467236,0.000966941,82,spine-year,openalex
+2016-12-31,construct,mixed_methods,Mixed methods,499,408,0.003366708,0.002396743,0.000969965,83,spine-year,curated
+2016-12-31,construct,ox_interdisciplinary,Interdisciplinary,473,494,0.003191288,0.002901939,0.000289349,84,spine-year,openalex
+2016-12-31,construct,ox_accent,Accent,462,388,0.003117072,0.002279256,0.000837817,85,spine-year,openalex
+2016-12-31,construct,task_based,Task-based language teaching,454,431,0.003063097,0.002531854,0.000531243,86,spine-year,curated
+2016-12-31,construct,ox_german_as_a_foreign_language,German as a Foreign Language,425,326,0.002867437,0.001915045,0.000952392,87,spine-year,openalex
+2016-12-31,construct,ox_language_evolution,Language Evolution,424,491,0.00286069,0.002884316,-2.3626e-05,88,spine-year,openalex
+2016-12-31,construct,ox_historical_linguistics,Historical Linguistics,415,498,0.002799968,0.002925437,-0.000125469,89,spine-year,openalex
+2016-12-31,construct,positioning_theory,Positioning theory,415,384,0.002799968,0.002255758,0.000544209,90,spine-year,curated
+2016-12-31,construct,ox_intercultural_communication,Intercultural Communication,414,406,0.002793221,0.002384995,0.000408226,91,spine-year,openalex
+2016-12-31,construct,ox_lexical_semantics,Lexical Semantics,409,459,0.002759486,0.002696336,6.315e-05,92,spine-year,openalex
+2016-12-31,construct,ox_language_typology,Language Typology,402,374,0.002712258,0.002197015,0.000515243,93,spine-year,openalex
+2016-12-31,construct,ox_literary_theory,Literary Theory,395,329,0.002665029,0.001932668,0.000732361,94,spine-year,openalex
+2016-12-31,construct,ox_lingua_franca_english,Lingua Franca English,394,361,0.002658283,0.002120648,0.000537635,95,spine-year,openalex
+2016-12-31,construct,ox_subtitling,Subtitling,391,307,0.002638042,0.001803432,0.00083461,96,spine-year,openalex
+2016-12-31,construct,ox_semantic_relations,Semantic Relations,385,400,0.00259756,0.002349748,0.000247812,97,spine-year,openalex
+2016-12-31,construct,ox_specialized_language,Specialized Language,382,305,0.00257732,0.001791683,0.000785637,98,spine-year,openalex
+2016-12-31,construct,intercultural_competence,Intercultural competence,371,395,0.002503104,0.002320376,0.000182727,99,spine-year,curated
+2016-12-31,construct,ox_lexical_influence,Lexical Influence,370,365,0.002496357,0.002144145,0.000352211,100,spine-year,openalex
+2016-12-31,construct,ox_identity_construction,Identity Construction,367,371,0.002476116,0.002179392,0.000296724,101,spine-year,openalex
+2016-12-31,construct,linguistic_landscape,Linguistic landscape,356,221,0.0024019,0.001298236,0.001103664,102,spine-year,curated
+2016-12-31,construct,ox_humanities,Humanities,352,320,0.002374912,0.001879799,0.000495114,103,spine-year,openalex
+2016-12-31,construct,clil,CLIL,339,279,0.002287202,0.001638949,0.000648253,104,spine-year,curated
+2016-12-31,construct,emi,English-medium instruction,339,317,0.002287202,0.001862176,0.000425027,105,spine-year,curated
+2016-12-31,construct,learner_identity,Learner identity,338,284,0.002280456,0.001668321,0.000612134,106,spine-year,curated
+2016-12-31,construct,ox_politeness_strategies,Politeness Strategies,331,365,0.002233227,0.002144145,8.9082e-05,107,spine-year,openalex
+2016-12-31,construct,teacher_identity,Language teacher identity,329,359,0.002219733,0.002108899,0.000110834,108,spine-year,curated
+2016-12-31,construct,ox_interactional_linguistics,Interactional Linguistics,328,312,0.002212986,0.001832804,0.000380183,109,spine-year,openalex
+2016-12-31,construct,ox_standardization_of_language,Standardization of Language,328,332,0.002212986,0.001950291,0.000262695,110,spine-year,openalex
+2016-12-31,construct,ox_philology,Philology,326,320,0.002199493,0.001879799,0.000319694,111,spine-year,openalex
+2016-12-31,construct,ox_neologisms,Neologisms,321,308,0.002165758,0.001809306,0.000356452,112,spine-year,openalex
+2016-12-31,construct,corrective_feedback,Corrective feedback,311,248,0.002098289,0.001456844,0.000641445,113,spine-year,curated
+2016-12-31,construct,ox_sociolinguistic_variation,Sociolinguistic Variation,310,266,0.002091542,0.001562583,0.000528959,114,spine-year,openalex
+2016-12-31,construct,study_abroad,Study abroad,300,298,0.002024073,0.001750562,0.000273511,115,spine-year,curated
+2016-12-31,construct,ox_cognitive_grammar,Cognitive Grammar,298,254,0.002010579,0.00149209,0.000518489,116,spine-year,openalex
+2016-12-31,construct,ox_indo_european,Indo-European,295,372,0.001990338,0.002185266,-0.000194927,117,spine-year,openalex
+2016-12-31,construct,ox_media_influence,Media Influence,280,240,0.001889135,0.001409849,0.000479286,118,spine-year,openalex
+2016-12-31,construct,ox_l2_motivation,L2 Motivation,279,276,0.001882388,0.001621326,0.000261062,119,spine-year,openalex
+2016-12-31,construct,ox_youth_language,Youth Language,269,228,0.001814919,0.001339357,0.000475562,120,spine-year,openalex
+2016-12-31,construct,ox_saussure,Saussure,258,181,0.001740703,0.001063261,0.000677442,121,spine-year,openalex
+2016-12-31,construct,pragmatic_competence,Pragmatic competence,250,213,0.001686727,0.001251241,0.000435487,122,spine-year,curated
+2016-12-31,construct,ox_turkic,Turkic,238,284,0.001605765,0.001668321,-6.2557e-05,123,spine-year,openalex
+2016-12-31,construct,translanguaging,Translanguaging,231,139,0.001558536,0.000816538,0.000741999,124,spine-year,curated
+2016-12-31,construct,ox_turn_taking,Turn-Taking,229,232,0.001545042,0.001362854,0.000182188,125,spine-year,openalex
+2016-12-31,construct,ox_cross_cultural_communication,Cross-Cultural Communication,227,279,0.001531549,0.001638949,-0.000107401,126,spine-year,openalex
+2016-12-31,construct,ox_speech_perception,Speech Perception,227,225,0.001531549,0.001321733,0.000209815,127,spine-year,openalex
+2016-12-31,construct,ox_ontologies,Ontologies,221,222,0.001491067,0.00130411,0.000186957,128,spine-year,openalex
+2016-12-31,construct,ox_translator_competence,Translator Competence,220,137,0.00148432,0.000804789,0.000679531,129,spine-year,openalex
+2016-12-31,construct,ox_audiovisual_translation,Audiovisual Translation,217,152,0.001464079,0.000892904,0.000571175,130,spine-year,openalex
+2016-12-31,construct,ox_language_rights,Language Rights,215,189,0.001450586,0.001110256,0.00034033,131,spine-year,openalex
+2016-12-31,construct,ox_task_based_instruction,Task-based Instruction,215,211,0.001450586,0.001239492,0.000211093,132,spine-year,openalex
+2016-12-31,construct,ox_politeness_theory,Politeness Theory,214,228,0.001443839,0.001339357,0.000104482,133,spine-year,openalex
+2016-12-31,construct,language_revitalization,Language revitalization,204,237,0.00137637,0.001392226,-1.5856e-05,134,spine-year,curated
+2016-12-31,construct,ox_literary_tradition,Literary Tradition,192,150,0.001295407,0.000881156,0.000414251,135,spine-year,openalex
+2016-12-31,construct,ox_linguistic_borrowing,Linguistic Borrowing,190,157,0.001281913,0.000922276,0.000359637,136,spine-year,openalex
+2016-12-31,construct,machine_translation,Machine translation,185,159,0.001248178,0.000934025,0.000314153,137,spine-year,curated
+2016-12-31,construct,large_language_models,Large language models,177,149,0.001194203,0.000875281,0.000318922,138,spine-year,curated
+2016-12-31,construct,sociocultural_theory,Sociocultural theory,177,169,0.001194203,0.000992769,0.000201434,139,spine-year,curated
+2016-12-31,construct,ox_role_play_techniques,Role Play Techniques,176,153,0.001187456,0.000898779,0.000288677,140,spine-year,openalex
+2016-12-31,construct,ox_dialectology,Dialectology,174,130,0.001173962,0.000763668,0.000410294,141,spine-year,openalex
+2016-12-31,construct,ox_historical_phonology,Historical Phonology,163,159,0.001099746,0.000934025,0.000165721,142,spine-year,openalex
+2016-12-31,construct,intelligibility,Intelligibility,161,133,0.001086252,0.000781291,0.000304961,143,spine-year,curated
+2016-12-31,construct,ox_multidimensionality,Multidimensionality,160,167,0.001079506,0.00098102,9.8486e-05,144,spine-year,openalex
+2016-12-31,construct,learner_engagement,Learner engagement,157,140,0.001059265,0.000822412,0.000236853,145,spine-year,curated
+2016-12-31,construct,ox_multimodal_communication,Multimodal Communication,154,225,0.001039024,0.001321733,-0.000282709,146,spine-year,openalex
+2016-12-31,construct,ox_ethnolinguistics,Ethnolinguistics,141,137,0.000951314,0.000804789,0.000146526,147,spine-year,openalex
+2016-12-31,construct,ox_universal_grammar,Universal Grammar,140,136,0.000944567,0.000798914,0.000145653,148,spine-year,openalex
+2016-12-31,construct,ox_knowledge_representation,Knowledge Representation,139,132,0.00093782,0.000775417,0.000162404,149,spine-year,openalex
+2016-12-31,construct,vocabulary_acquisition,Vocabulary acquisition,136,108,0.00091758,0.000634432,0.000283148,150,spine-year,curated
+2016-12-31,construct,willingness_to_communicate,Willingness to communicate,133,106,0.000897339,0.000622683,0.000274656,151,spine-year,curated
+2016-12-31,construct,ox_humboldt,Humboldt,126,63,0.000850111,0.000370085,0.000480025,152,spine-year,openalex
+2016-12-31,construct,ox_stereotype_analysis,Stereotype Analysis,126,120,0.000850111,0.000704924,0.000145186,153,spine-year,openalex
+2016-12-31,construct,ox_nationalism,Nationalism,120,94,0.000809629,0.000552191,0.000257438,154,spine-year,openalex
+2016-12-31,construct,ox_sociology_of_translation,Sociology of Translation,116,77,0.000782642,0.000452327,0.000330315,155,spine-year,openalex
+2016-12-31,construct,ox_anglicisms,Anglicisms,114,136,0.000769148,0.000798914,-2.9767e-05,156,spine-year,openalex
+2016-12-31,construct,meta_analysis,Meta-analysis,110,148,0.00074216,0.000869407,-0.000127247,157,spine-year,curated
+2016-12-31,construct,ox_teacher_cognition,Teacher Cognition,108,121,0.000728666,0.000710799,1.7867e-05,158,spine-year,openalex
+2016-12-31,construct,ox_audio_description,Audio Description,107,85,0.000721919,0.000499322,0.000222598,159,spine-year,openalex
+2016-12-31,construct,written_corrective_feedback,Written corrective feedback,107,90,0.000721919,0.000528693,0.000193226,160,spine-year,curated
+2016-12-31,construct,ox_occitan,Occitan,105,113,0.000708426,0.000663804,4.4622e-05,161,spine-year,openalex
+2016-12-31,construct,ox_captioning,Captioning,99,108,0.000667944,0.000634432,3.3512e-05,162,spine-year,openalex
+2016-12-31,construct,ox_diglossia,Diglossia,99,83,0.000667944,0.000487573,0.000180371,163,spine-year,openalex
+2016-12-31,construct,ox_semitic_languages,Semitic Languages,96,62,0.000647703,0.000364211,0.000283492,164,spine-year,openalex
+2016-12-31,construct,ox_social_justice,Social Justice,94,70,0.00063421,0.000411206,0.000223004,165,spine-year,openalex
+2016-12-31,construct,ox_racism,Racism,90,70,0.000607222,0.000411206,0.000196016,166,spine-year,openalex
+2016-12-31,construct,replication_study,Replication study,90,96,0.000607222,0.00056394,4.3282e-05,167,spine-year,curated
+2016-12-31,construct,eye_tracking,Eye-tracking,84,81,0.00056674,0.000475824,9.0916e-05,168,spine-year,curated
+2016-12-31,construct,language_aptitude,Language aptitude,81,84,0.0005465,0.000493447,5.3053e-05,169,spine-year,curated
+2016-12-31,construct,ox_textual_criticism,Textual Criticism,81,68,0.0005465,0.000399457,0.000147042,170,spine-year,openalex
+2016-12-31,construct,ox_troubadours,Troubadours,75,78,0.000506018,0.000458201,4.7817e-05,171,spine-year,openalex
+2016-12-31,construct,ox_proto_indo_european,Proto-Indo-European,74,103,0.000499271,0.00060506,-0.000105789,172,spine-year,openalex
+2016-12-31,construct,ox_historiography,Historiography,73,44,0.000492524,0.000258472,0.000234052,173,spine-year,openalex
+2016-12-31,construct,ox_social_movements,Social Movements,72,60,0.000485778,0.000352462,0.000133315,174,spine-year,openalex
+2016-12-31,construct,ox_health_communication,Health Communication,68,89,0.00045879,0.000522819,-6.4029e-05,175,spine-year,openalex
+2016-12-31,construct,ox_heritage_language_maintenance,Heritage Language Maintenance,67,61,0.000452043,0.000358337,9.3706e-05,176,spine-year,openalex
+2016-12-31,construct,washback,Washback,67,58,0.000452043,0.000340714,0.000111329,177,spine-year,curated
+2016-12-31,construct,ideal_l2_self,Ideal L2 self,60,56,0.000404815,0.000328965,7.585e-05,178,spine-year,curated
+2016-12-31,construct,narrative_inquiry,Narrative inquiry,59,47,0.000398068,0.000276095,0.000121972,179,spine-year,curated
+2016-12-31,construct,complex_dynamic_systems,Complex dynamic systems,58,49,0.000391321,0.000287844,0.000103477,180,spine-year,curated
+2016-12-31,construct,post_editing,Post-editing,57,60,0.000384574,0.000352462,3.2112e-05,181,spine-year,curated
+2016-12-31,construct,ox_multimedia_learning,Multimedia Learning,53,52,0.000357586,0.000305467,5.2119e-05,182,spine-year,openalex
+2016-12-31,construct,comprehensible_input,Comprehensible input,50,45,0.000337345,0.000264347,7.2999e-05,183,spine-year,curated
+2016-12-31,construct,ox_medieval_literature,Medieval Literature,50,62,0.000337345,0.000364211,-2.6865e-05,184,spine-year,openalex
+2016-12-31,construct,ox_interlanguage_development,Interlanguage Development,49,48,0.000330599,0.00028197,4.8629e-05,185,spine-year,openalex
+2016-12-31,construct,superdiversity,Superdiversity,45,50,0.000303611,0.000293719,9.892e-06,186,spine-year,curated
+2016-12-31,construct,ox_migration_and_integration,Migration and Integration,43,28,0.000290117,0.000164482,0.000125635,187,spine-year,openalex
+2016-12-31,construct,formulaic_language,Formulaic language,42,64,0.00028337,0.00037596,-9.259e-05,188,spine-year,curated
+2016-12-31,construct,data_driven_learning,Data-driven learning,41,36,0.000276623,0.000211477,6.5146e-05,189,spine-year,curated
+2016-12-31,construct,ox_medieval_europe,Medieval Europe,38,26,0.000256383,0.000152734,0.000103649,190,spine-year,openalex
+2016-12-31,construct,ox_scalar_implicature,Scalar Implicature,37,29,0.000249636,0.000170357,7.9279e-05,191,spine-year,openalex
+2016-12-31,construct,dynamic_assessment,Dynamic assessment,35,41,0.000236142,0.000240849,-4.707e-06,192,spine-year,curated
+2016-12-31,construct,ox_linguistic_historiography,Linguistic Historiography,35,23,0.000236142,0.000135111,0.000101031,193,spine-year,openalex
+2016-12-31,construct,ox_middle_eastern_languages,Middle Eastern Languages,32,24,0.000215901,0.000140985,7.4916e-05,194,spine-year,openalex
+2016-12-31,construct,ox_jesuits,Jesuits,31,40,0.000209154,0.000234975,-2.5821e-05,195,spine-year,openalex
+2016-12-31,construct,ox_pragmatic_borrowing,Pragmatic Borrowing,30,18,0.000202407,0.000105739,9.6669e-05,196,spine-year,openalex
+2016-12-31,construct,ox_urban_linguistics,Urban Linguistics,22,27,0.000148432,0.000158608,-1.0176e-05,197,spine-year,openalex
+2016-12-31,construct,ox_hispanic_linguistics,Hispanic Linguistics,21,24,0.000141685,0.000140985,7e-07,198,spine-year,openalex
+2016-12-31,construct,ox_missionary_linguistics,Missionary Linguistics,21,25,0.000141685,0.000146859,-5.174e-06,199,spine-year,openalex
+2016-12-31,construct,ox_innovation_management,Innovation Management,20,10,0.000134938,5.8744e-05,7.6194e-05,200,spine-year,openalex
+2016-12-31,construct,automated_writing_evaluation,Automated writing evaluation,19,15,0.000128191,8.8116e-05,4.0076e-05,201,spine-year,curated
+2016-12-31,construct,ox_neo_aramaic_dialects,Neo-Aramaic Dialects,16,19,0.000107951,0.000111613,-3.662e-06,202,spine-year,openalex
+2016-12-31,construct,ox_oral_epics,oral epics,10,13,6.7469e-05,7.6367e-05,-8.898e-06,203,spine-year,openalex
+2016-12-31,construct,raciolinguistics,Raciolinguistics,6,2,4.0481e-05,1.1749e-05,2.8733e-05,204,spine-year,curated
+2016-12-31,construct,duolingo,Duolingo,3,1,2.0241e-05,5.874e-06,1.4366e-05,205,spine-year,curated
+2016-12-31,construct,mall,Mobile-assisted language learning,3,5,2.0241e-05,2.9372e-05,-9.131e-06,206,spine-year,curated
+2016-12-31,construct,chatgpt,ChatGPT,0,3,0.0,1.7623e-05,-1.7623e-05,207,spine-year,curated
 2016-12-31,construct,generative_ai,Generative AI,0,0,0.0,0.0,0.0,208,spine-year,curated
 2016-12-31,construct,ox_manuscriptology,manuscriptology,0,0,0.0,0.0,0.0,209,spine-year,openalex
