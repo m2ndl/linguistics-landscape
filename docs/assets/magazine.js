@@ -27,9 +27,10 @@ function ledeText(e, isHeadline, curRec) {
 
 function selectTerm(id) {
   const leaders = (_data.current && _data.current.leaders) || [];
-  const headlineId = (leaders[0] || (_data.latest.rising || [])[0] || {}).id;
+  const headlineId = (leaders[0] || (_data.latest.rising || [])[0] || (_data.latest.cooling || [])[0] || {}).id;
   const useId = id || headlineId;
   const isHeadline = useId === headlineId;
+  const isProvisionalLead = isHeadline && !!leaders.length;
   // Prefer the firm entry (has growth %); fall back to the current-year leader record.
   let e = firmOf(useId) || leaders.find(x => x.id === useId)
         || (_data.latest.rising || [])[0] || (_data.latest.cooling || [])[0];
@@ -39,12 +40,13 @@ function selectTerm(id) {
   const cur = _data.current || {};
   const kicker = document.getElementById("kicker");
   if (kicker) {
-    if (isHeadline) kicker.textContent = cur.provisional ? T("kicker_so_far", { year: cur.year }) : T("kicker_in", { year: cur.year });
+    if (isProvisionalLead) kicker.textContent = T("kicker_so_far", { year: cur.year });
+    else if (isHeadline) kicker.textContent = T("movers_in", { year: _data.refYear });
     else kicker.innerHTML = `<span class="reset-link">${escapeHtml(T("kicker_back"))}</span>`;
   }
   setText("lead-term", cLabel(e.id, e.label));
   const curLeader = leaders.find(x => x.id === e.id);
-  const sentence = ledeText(e, isHeadline, curLeader && curLeader.count_recent);
+  const sentence = ledeText(e, isProvisionalLead, curLeader && curLeader.count_recent);
   // Arabic letters join, so a single floated drop cap would sit detached and wrong; skip it in Arabic.
   if (curLang() === "ar") { setText("dropcap", ""); setText("lede-rest", sentence); }
   else { setText("dropcap", sentence.slice(0, 1)); setText("lede-rest", sentence.slice(1)); }
@@ -114,6 +116,10 @@ function render() {
   const dates = (trends && trends.snapshots) || [];
   const span = dates.length ? `${dates[0].slice(0, 4)}${curLang() === "ar" ? " إلى " : " to "}${dates[dates.length - 1].slice(0, 4)}` : "";
   const works = INT((latest.totals || {}).count_recent);
+  const provisional = latest.provisional_years || (cur.provisional && cur.year ? [cur.year] : []);
+  const years = new Intl.ListFormat(curLang(), { type: "conjunction" }).format(provisional.map(String));
+  const caption = document.querySelector(".cover-cap");
+  if (caption) caption.textContent = T("cover_cap") + (years ? " " + T("cover_excluded", { years }) : "");
   setText("stats-inline", span ? T("stats_inline", { works: works, span: span }) : "");
 
   const moverHead = _data.refYear ? T("movers_in", { year: _data.refYear }) : T("movers_this_year");

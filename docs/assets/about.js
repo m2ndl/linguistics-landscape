@@ -20,7 +20,6 @@
     if (meta) {
       if (meta.construct_count) { set("n-constructs", meta.construct_count); set("n-constructs-ar", meta.construct_count); }
       if (meta.reference_year) { set("ref-year", meta.reference_year); set("ref-year-ar", meta.reference_year); }
-      if (meta.current_year) { set("cur-year", meta.current_year); set("cur-year-ar", meta.current_year); }
       if (meta.subfields && meta.subfields.length) {
         var esc = function (s) { return (s == null ? "" : String(s)).replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); };
         var parts = meta.subfields.map(function (s) { return "<em>" + esc(s.label) + "</em> (" + esc(s.field) + ")"; });
