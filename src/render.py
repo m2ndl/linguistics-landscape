@@ -69,19 +69,24 @@ def build_all(scope: dict | None = None, generated_on: str | None = None) -> lis
     dates = sorted(all_snaps)
     gen = generated_on or dt.date.today().isoformat()
 
-    # Firm movements are read from the latest COMPLETE year; the partial current year is
-    # surfaced separately, by rank only (see metrics for why the partial-year % is unreliable).
-    ref = metrics.latest_complete_date(all_snaps)
-    trends = metrics.classify_trends(all_snaps, scope, reference_date=ref)
-    current = metrics.current_year_leaders(all_snaps, scope)
+    # A date ending in December 31 denotes a calendar-year snapshot, not indexing maturity.
+    complete_dates = metrics.comparison_dates(dates, scope, gen)
+    comparison_set = set(complete_dates)
+    ref = complete_dates[-1] if complete_dates else None
+    trends = metrics.classify_trends({d: all_snaps[d] for d in complete_dates}, scope,
+                                     reference_date=ref)
+    # One snapshot per provisional year, including a finished calendar year still indexing.
+    by_year = {d[:4]: d for d in dates if d <= gen and (not ref or d > ref)}
+    provisional = [metrics.provisional_year_leaders(all_snaps, scope, by_year[y])
+                   for y in sorted(by_year)]
+    # Fresh January samples may have too few papers. Until they qualify, keep the previous
+    # provisional leaderboard, and disclose all provisional years alongside the chart.
+    current = next((p for p in reversed(provisional) if p["leaders"]),
+                   {"year": None, "provisional": False, "leaders": []})
+    provisional_years = [p["year"] for p in provisional]
     series = metrics.build_timeseries(all_snaps)
     feed = papers.load_feed()
-
-    # The chart plots complete years only, so the partial current year cannot add a misleading
-    # end-of-line uptick. The full series (including the partial year) still ships in constructs.csv.
-    complete_dates = [d for d in dates if metrics.is_complete_year(d)]
-    # Headline corpus figure is the last complete year, not the part-indexed current one.
-    totals = metrics.field_totals(all_snaps, complete_dates or dates)
+    totals = metrics.field_totals(all_snaps, complete_dates)
 
     # Keep trends.json light: only the constructs we actually plot.
     shown = {e["id"] for e in trends["rising"]} | {e["id"] for e in trends["cooling"]}
@@ -94,7 +99,7 @@ def build_all(scope: dict | None = None, generated_on: str | None = None) -> lis
     for tid in shown:
         if tid not in series:
             continue
-        pts = [p for p in series[tid]["points"] if metrics.is_complete_year(p["date"])]
+        pts = [p for p in series[tid]["points"] if p["date"] in comparison_set]
         series_out[tid] = {"label": series[tid]["label"], "points": pts}
 
     written = [
@@ -109,14 +114,15 @@ def build_all(scope: dict | None = None, generated_on: str | None = None) -> lis
             "narrative": narrative.weekly_narrative(trends, totals, current),
             "reference_year": (ref or "")[:4],
             "current_year": current,
+            "provisional_years": provisional_years,
             "rising": trends["rising"],
             "cooling": trends["cooling"],
             "papers": feed,
-            "snapshot_count": trends.get("snapshot_count", len(dates)),
+            "snapshot_count": len(dates),
         }),
         _write("trends.json", {
             "snapshots": complete_dates,
-            "field_total_series": [p for p in totals["series"] if metrics.is_complete_year(p["date"])],
+            "field_total_series": [p for p in totals["series"] if p["date"] in comparison_set],
             "topics": series_out,
         }),
         _write("meta.json", {
@@ -127,6 +133,7 @@ def build_all(scope: dict | None = None, generated_on: str | None = None) -> lis
             "latest_snapshot": dates[-1] if dates else None,
             "reference_year": (ref or "")[:4],
             "current_year": current.get("year"),
+            "provisional_years": provisional_years,
             "construct_count": sum(1 for r in all_snaps[dates[-1]] if r.get("dimension_type") == "construct") if dates else 0,
             "subfields": scope["openalex"]["subfield_union"],
         }),
@@ -143,7 +150,7 @@ def build_all(scope: dict | None = None, generated_on: str | None = None) -> lis
         sr, sp = _f(r.get("share_recent")), _f(r.get("share_prior"))
         growth = (sr / sp - 1.0) if sp > 0 else None
         pts = [{"year": int(p["date"][:4]), "share": round(p["share"], 9), "papers": int(p["count"])}
-               for p in (series.get(cid, {}).get("points") or []) if metrics.is_complete_year(p["date"])]
+               for p in (series.get(cid, {}).get("points") or []) if p["date"] in comparison_set]
         constructs_out.append({
             "id": cid, "label": r["dimension_label"], "source": r.get("data_version", ""),
             "latest_share": round(sr, 9), "latest_papers": int(_f(r.get("count_recent"))),
@@ -156,6 +163,7 @@ def build_all(scope: dict | None = None, generated_on: str | None = None) -> lis
         "generated_on": gen,
         "reference_year": (ref or "")[:4],
         "current_year": current.get("year"),
+        "provisional_years": provisional_years,
         "complete_years": [int(d[:4]) for d in complete_dates],
         "count": len(constructs_out),
         "constructs": constructs_out,

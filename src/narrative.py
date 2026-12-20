@@ -21,7 +21,7 @@ def weekly_narrative(trends: dict, totals: dict, current: dict | None = None) ->
     ref_year = (trends.get("latest") or "")[:4]
     n = int(totals.get("count_recent", 0))
     if n:
-        parts.append(f"In {ref_year}, the last fully indexed year, the linguistics and language "
+        parts.append(f"In {ref_year}, the latest comparison year, the linguistics and language "
                      f"literature recorded about {n:,} indexed works.")
 
     if trends.get("baseline_building"):
@@ -46,7 +46,7 @@ def weekly_narrative(trends: dict, totals: dict, current: dict | None = None) ->
 
     if current and current.get("provisional") and current.get("leaders"):
         names = ", ".join(e["label"] for e in current["leaders"][:3])
-        parts.append(f"So far in {current['year']}, the constructs gaining fastest are {names}, "
-                     f"though that year is only partly indexed.")
+        parts.append(f"In the provisional {current['year']} data, the fastest-rising constructs are {names}, "
+                     f"ranked using the records indexed so far.")
 
     return " ".join(parts)

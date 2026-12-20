@@ -73,3 +73,7 @@ guard against reading a three-week wiggle as a real trend.
 Counts come from OpenAlex. To spot-check a topic, open
 `https://api.openalex.org/works?filter=primary_topic.subfield.id:1203|3310&group_by=primary_topic.id&api_key=YOUR_KEY`
 in a browser and compare.
+
+### Moving the comparison year forward
+
+The weekly run still refreshes all indexed years. To promote a newer year to the charts and headline comparisons, review coverage and movement across successive snapshots, then advance `trends.comparison_through_year` in `config/scope.json`. A December 31 snapshot key identifies a calendar year and does not establish that indexing is complete.

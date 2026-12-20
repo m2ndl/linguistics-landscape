@@ -41,24 +41,25 @@ const STR = {
 
     /* front page */
     kicker_default: "The fastest riser this year",
-    kicker_so_far: "Fastest rising so far in {year}",
+    kicker_so_far: "Fastest rising in {year} · provisional",
     kicker_in: "Fastest rising in {year}",
     kicker_back: "← Back to the fastest riser",
     loading: "Loading…",
     no_movers: "No clear movers yet.",
     warming: "Warming up. The first weekly snapshot appears here soon.",
     cover_frame: "Every year, more is published on some research topics and less on others. This page tracks that. The topic rising fastest:",
-    cover_hd_sr: "This year's fastest-rising topic in language research",
-    lede_headline: "Of every research topic we track, this one is rising fastest in {curYear}, {sofar}. The chart shows its share of the field through {refYear}, the last full year of data. Select any topic below to see its own history.",
-    lede_sofar_yes: "already in about {n} papers so far",
+    cover_hd_sr: "Featured trend in language research",
+    lede_headline: "In the provisional {curYear} data, this topic rose fastest, {sofar}. The chart shows its share of the field through {refYear}, the latest comparison year. Select any topic below to see its own history.",
+    lede_sofar_yes: "with about {n} indexed papers",
     lede_sofar_no: "still gaining ground",
     lede_other_papers: "This topic was {dir} through {refYear}, in about {n} papers that year. Select another name to compare.",
     lede_other_nopapers: "This topic was {dir} through {refYear}. Select another name to compare.",
     dir_rising: "rising", dir_fading: "fading",
-    ctx_change_through: "change in papers, {year} vs the year before",
+    ctx_change_through: "change in share, {year} vs the year before",
     ctx_rising_sofar: "rising in {year} so far",
     na: "n/a",
-    cover_cap: "Each topic's share of the field's published work across the full years. The current year so far is provisional and left off the chart. Hover to read any year.",
+    cover_cap: "Share of the field’s published work across comparison years. Hover to read any year.",
+    cover_excluded: "Data for {years} are provisional and excluded from the chart.",
     movers_in: "Movers in {year}", movers_this_year: "Movers this year",
     rising_col: "Rising", fading_col: "Fading",
     no_risers: "No clear risers yet.", no_decliners: "No clear decliners yet.",
@@ -110,7 +111,7 @@ const STR = {
     ex_th_construct: "Construct", ex_th_share: "Share", ex_th_trend: "Trend", ex_th_change: "Change",
     ex_share_year: "Share ’{yy}",
     ex_empty_html: "No constructs match. <button type=\"reset\" form=\"ex-form\" class=\"linklike\">Reset filters.</button>",
-    ex_note: "Change is the firm move from the prior year to the last complete year. Trend lines plot complete years only; the partly indexed current year is left out of every percentage.",
+    ex_note: "Change compares the latest comparison year with the year before it. The chart and percentages exclude provisional years.",
     ex_warming: "Warming up. The first snapshot appears here soon.",
     ex_src_curated_badge: "curated",
     spark_aria: "{label}, share {word} over the complete years",
@@ -163,7 +164,7 @@ const STR = {
     slow_sort_move_desc: "Biggest climb", slow_sort_move_asc: "Biggest slip", slow_sort_rank: "Rank in ’{yy1}",
     slow_spark_aria: "{label}, rank {word} from {y0} to {y1}",
     slow_w_up: "climbing", slow_w_down: "slipping", slow_w_flat: "roughly steady",
-    slow_note: "Ranks compare the constructs we track to one another, within each year. The current year is still indexing, so the table ends at the last complete year, {y1}.",
+    slow_note: "Ranks compare the constructs we track to one another, within each year. The table ends at the latest comparison year, {y1}, and excludes provisional years.",
 
     /* Against their best year */
     doc_title_bestyear: "Against their best year · Word on the Street",
@@ -235,9 +236,9 @@ const STR = {
     prov_openalex: "OpenAlex topic keyphrase",
     c_kicker: "{prov} · ranked {rank} of {total} by {refYear} share",
     c_sf_none: "Tracked across the field; no firm year-over-year change yet.",
-    c_sf_flat: "Little changed through {refYear}, the last fully indexed year.",
-    c_sf_down: "Fading through {refYear}, the last fully indexed year.",
-    c_sf_up: "Rising through {refYear}, the last fully indexed year.",
+    c_sf_flat: "Little changed through {refYear}, the latest comparison year.",
+    c_sf_down: "Fading through {refYear}, the latest comparison year.",
+    c_sf_up: "Rising through {refYear}, the latest comparison year.",
     c_lede_none: "{label} accounted for {share} of the field's output in {refYear}.",
     c_lede_flat: "{label} accounted for {share} of the field's output in {refYear}, little changed on the year before.",
     c_lede_move: "{label} accounted for {share} of the field's output in {refYear}, {updown} {moved} on the year before.",
@@ -258,7 +259,7 @@ const STR = {
     c_read_papers_head: "Read the papers",
     c_oa_link: "View these works on OpenAlex →",
     c_oa_note: "Opens OpenAlex filtered to the two linguistics subfields and matched on title and abstract, the same rule behind the counts here. Individual papers are not stored, so the live list will differ slightly as indexing continues.",
-    c_about_nums_cov_html: "Trends are share of the field's output, ranked on the last complete year. Read the full <a href=\"about.html\">methodology and limits</a>.",
+    c_about_nums_cov_html: "Trends are share of the field's output, ranked on the latest comparison year. Read the full <a href=\"about.html\">methodology and limits</a>.",
 
     coverage_note: "Every figure is each construct's share of the OpenAlex-indexed, mostly-English journal literature."
   },
@@ -321,7 +322,7 @@ function ensureAr(cb) {
   if (_arWaiters) { _arWaiters.push(cb); return; }
   _arWaiters = [cb];
   var s = document.createElement("script");
-  s.src = "assets/i18n.ar.js?v=5";
+  s.src = "assets/i18n.ar.js?v=6";
   s.onload = function () { _arLoaded = true; var w = _arWaiters; _arWaiters = null; w.forEach(function (f) { f(); }); };
   s.onerror = function () { var w = _arWaiters; _arWaiters = null; w.forEach(function (f) { f(); }); };
   document.head.appendChild(s);

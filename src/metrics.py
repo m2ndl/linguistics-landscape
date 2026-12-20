@@ -163,16 +163,11 @@ def field_totals(all_snaps: dict[str, list[dict]], dates: list[str] | None = Non
     return {"count_recent": latest_total, "series": series}
 
 
-def is_complete_year(date_str: str) -> bool:
-    """A snapshot stands for a complete calendar year iff its date is that year's 31 Dec.
-    build_series writes complete years as YYYY-12-31 and the partial current year as today's
-    date, so this cleanly separates settled years from the still-indexing current one."""
-    return bool(date_str) and date_str.endswith("-12-31")
-
-
-def latest_complete_date(all_snaps: dict[str, list[dict]]) -> str | None:
-    complete = [d for d in sorted(all_snaps) if is_complete_year(d)]
-    return complete[-1] if complete else None
+def comparison_dates(dates: list[str], scope: dict, generated_on: str) -> list[str]:
+    """Calendar completion is necessary but not sufficient for published comparisons."""
+    cutoff = int(scope["trends"]["comparison_through_year"])
+    return sorted(d for d in dates if d.endswith("-12-31")
+                  and d < generated_on and int(d[:4]) <= cutoff)
 
 
 def classify_trends(all_snaps: dict[str, list[dict]], scope: dict, dim_type: str = "construct",
@@ -186,7 +181,7 @@ def classify_trends(all_snaps: dict[str, list[dict]], scope: dict, dim_type: str
     reference_date pins which snapshot the rising/cooling movement is read from. The site uses
     the latest COMPLETE year here, because the partial current year is only fractionally indexed
     and inflates every construct's share roughly uniformly (an artifact, not a trend). The current
-    year is surfaced separately, by rank only, via current_year_leaders().
+    year is surfaced separately, by rank only, via provisional_year_leaders().
     """
     dates = sorted(all_snaps)
     g = scope["trends"]
@@ -239,40 +234,23 @@ def classify_trends(all_snaps: dict[str, list[dict]], scope: dict, dim_type: str
     }
 
 
-def current_year_leaders(all_snaps: dict[str, list[dict]], scope: dict,
-                         dim_type: str = "construct", top: int = 6) -> dict:
-    """
-    The current year's fastest-rising constructs, by RANK only.
-
-    The latest snapshot is the still-indexing current year, where every construct's share is
-    inflated roughly uniformly, so the growth PERCENTAGES are not trustworthy and are not shown.
-    The ORDER, however, is robust to a uniform multiplicative inflation, so naming who is surging
-    "this year so far" is honest where quoting how much would not be. Counts use a relaxed floor
-    because only a fraction of the year is indexed.
-    """
-    dates = sorted(all_snaps)
-    if not dates:
-        return {"year": None, "provisional": False, "leaders": []}
-    latest = dates[-1]
-    provisional = not is_complete_year(latest)
-    # Rank by relative growth, but keep the headline leaders substantial: a half-indexed year
-    # makes tiny constructs (n in the teens) jump to the top on noise, so hold the floor up.
+def provisional_year_leaders(all_snaps: dict[str, list[dict]], scope: dict, date: str,
+                             dim_type: str = "construct", top: int = 6) -> dict:
+    """Show an indicative ordering, without publishing unstable growth percentages."""
     floor = max(scope["trends"]["min_works_per_window"], 50)
-
     rows = []
-    for r in all_snaps[latest]:
+    for r in all_snaps[date]:
         if r.get("dimension_type") != dim_type:
             continue
         sr, sp = _f(r.get("share_recent")), _f(r.get("share_prior"))
         c = int(_f(r.get("count_recent")))
-        if c < floor or sp <= 0:
+        if c < floor or not 0 < sp < sr:
             continue
-        rows.append({
-            "id": r["dimension_id"], "label": r["dimension_label"],
-            "count_recent": c, "share_recent": sr, "ratio": sr / sp,
-        })
-    rows.sort(key=lambda e: e["ratio"], reverse=True)
-    return {"year": latest[:4], "provisional": provisional, "leaders": rows[:top]}
+        rows.append((sr / sp, {
+            "id": r["dimension_id"], "label": r["dimension_label"], "count_recent": c,
+        }))
+    rows.sort(key=lambda e: e[0], reverse=True)
+    return {"year": date[:4], "provisional": True, "leaders": [row for _, row in rows[:top]]}
 
 
 def most_discussed(all_snaps: dict[str, list[dict]], dim_type: str = "construct", top: int = 12) -> list[dict]:

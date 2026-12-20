@@ -127,7 +127,7 @@
            <em>Linguistics and Language</em> (Social Sciences)</span>. Both are included: the
            Arts and Humanities branch is several times larger, and scoping to one alone would silently drop
            most of the literature, including much of sociolinguistics, pragmatics, and language policy. In
-           the last fully indexed year the corpus held about <span id="corpus-size">75,000</span> works.</p>
+           the latest comparison year the corpus held about <span id="corpus-size">75,000</span> works.</p>
       </section>
 
       <section class="feature">
@@ -151,29 +151,23 @@
           <li><b>Matching.</b> A paper counts toward a construct when the construct's phrase appears in its
               title or abstract (OpenAlex's <span class="mono">title_and_abstract.search</span>). A paper
               can match several constructs, so the shares do not sum to one.</li>
-          <li><b>Year over year, on the last complete year.</b> The headline movements compare the most
-              recent <em>fully indexed</em> year (<span id="ref-year">2025</span>) against the year before
-              it. Ranking is by relative change in share, which is what lets a construct read as "up 224%".</li>
-          <li><b>The current year, by rank only.</b> <span id="cur-year">2026</span> is shown as the lead,
-              as an ordering of which constructs are gaining fastest so far. Its percentages stay unpublished,
-              for the reason given in the next section.</li>
+          <li><b>Year over year.</b> The headline percentages compare <span id="ref-year">2025</span>,
+              the latest comparison year, with the year before it. Ranking is by relative change in share.</li>
+          <li><b>Provisional data, by rank only.</b> The latest provisional year with enough papers can
+              supply the lead topic. Its position can change as OpenAlex adds more records.</li>
           <li><b>Guards against false trends.</b> A construct must clear a minimum yearly volume and keep
               moving the same direction across several consecutive years before it is treated as confirmed.</li>
         </ul>
       </section>
 
       <section class="feature">
-        <h2 class="rule-head"><span>Why the current year is provisional</span></h2>
-        <p>OpenAlex keeps adding records for a year well after that year ends, and a paper's abstract often
-           arrives later still. Because a construct is matched on title and abstract text, the part of a
-           year that is already indexed is richer in matchable text than the year as a whole will be. The
-           visible effect is that, in the current year, almost every construct's share is inflated by a
-           similar factor at once, so raw year-to-date growth would read as "everything rising" with no real
-           losers. That is an artifact of indexing.</p>
-        <p>Two design choices follow. The firm percentages and the chart use only complete years, where the
-           distortion has largely settled. The current year is summarised by <em>rank</em>, since the order
-           of the fastest risers survives a distortion that lifts everything together. As OpenAlex finishes
-           indexing, the recent years firm up.</p>
+        <h2 class="rule-head"><span>Why recent years are provisional</span></h2>
+        <p>OpenAlex keeps adding records for a year after it ends. Abstracts can arrive later than
+           the papers they belong to. This can change topic shares and rankings, especially for recent
+           years.</p>
+        <p>Charts and year-over-year figures stop at the latest comparison year. The cutoff is set
+           separately from the calendar and stays in place until it is reviewed. Figures for comparison
+           years can still change as the index is updated.</p>
       </section>
 
       <section class="feature">
@@ -204,8 +198,7 @@
       <section class="feature">
         <h2 class="rule-head"><span>The dataset</span></h2>
         <p>The full series is downloadable as one long-format CSV: one row per construct per year, every year
-           on record. The latest year is the partial current year, flagged provisional above; the rest
-           are complete years.</p>
+           on record. Years after the latest comparison year are provisional.</p>
         <table class="dict">
           <thead>
             <tr><th>Column</th><th>Type</th><th>Meaning</th></tr>
@@ -259,7 +252,7 @@
            اللسانيات الفرعيين في OpenAlex: «اللغة واللسانيات» (الآداب والعلوم الإنسانية) و«اللسانيات واللغة»
            (العلوم الاجتماعية). وكلاهما مشمول: فرع الآداب والعلوم الإنسانية أكبر بأضعاف، وقصر النطاق على واحد
            وحده يُسقِط بصمت معظم الأدبيات، ومنها كثير من اللسانيات الاجتماعية والتداولية والسياسة اللغوية. وفي
-           آخر عام مكتمل الفهرسة ضمّت المدوّنة نحو <span id="corpus-size-ar">75,000</span> عمل.</p>
+           آخر أعوام المقارنة ضمّت المدوّنة نحو <span id="corpus-size-ar">75,000</span> عمل.</p>
       </section>
 
       <section class="feature">
@@ -281,26 +274,21 @@
           <li><b>المطابقة.</b> تُحسَب الورقة ضمن مفهوم حين تظهر عبارته في عنوانها أو ملخّصها (خاصّية
               <span class="mono">title_and_abstract.search</span> في OpenAlex). وقد تطابق الورقة عدّة مفاهيم،
               فالحصص لا تجمع إلى واحد.</li>
-          <li><b>تغيّر سنوي على آخر عام مكتمل.</b> تقارن التحرّكات الرئيسة آخرَ عام مكتمل الفهرسة
-              (<span id="ref-year-ar">2025</span>) بالعام السابق له. والترتيب بحسب التغيّر النسبي في الحصّة،
-              وهو ما يجعل مفهومًا يُقرأ بـ«ارتفاع 224%».</li>
-          <li><b>العام الجاري بالترتيب فقط.</b> يظهر <span id="cur-year-ar">2026</span> في الصدارة، بوصفه
-              ترتيبًا للمفاهيم الأسرع صعودًا حتى الآن. وتبقى نسبه غير منشورة، للسبب المذكور في القسم التالي.</li>
+          <li><b>التغيّر السنوي.</b> تقارن النسب الرئيسة <span id="ref-year-ar">2025</span>، آخر أعوام
+              المقارنة، بالعام السابق له. ويعتمد الترتيب على التغيّر النسبي في الحصّة.</li>
+          <li><b>البيانات الأولية بالترتيب فقط.</b> يُختار موضوع الصدارة من أحدث عام أولي تتوافر له أوراق
+              كافية. وقد يتغيّر ترتيبه مع إضافة سجلات جديدة إلى OpenAlex.</li>
           <li><b>حواجز ضدّ الاتجاهات الزائفة.</b> على المفهوم أن يتجاوز حدًّا أدنى من الحجم السنوي وأن
               يستمرّ في الاتجاه نفسه عبر عدّة أعوام متتالية قبل أن يُعَدّ مؤكَّدًا.</li>
         </ul>
       </section>
 
       <section class="feature">
-        <h2 class="rule-head"><span>لماذا العام الجاري أوّليّ</span></h2>
-        <p>يواصل OpenAlex إضافة سجلّات لعامٍ ما بعد انتهائه بوقت طويل، وكثيرًا ما يصل ملخّص الورقة متأخّرًا
-           أكثر. ولأن المفهوم يُطابَق على نصّ العنوان والملخّص، فإن الجزء المفهرَس من العام يكون أغنى بالنصّ
-           القابل للمطابقة ممّا سيكون عليه العام كاملًا. والأثر الظاهر أن حصّة كل مفهوم تقريبًا في العام الجاري
-           تنتفخ بعامل متقارب دفعةً واحدة، فيُقرأ النموّ الخام حتى تاريخه ارتفاعًا شاملًا بلا خاسرين. وذلك أثرٌ
-           من الفهرسة.</p>
-        <p>ويترتّب على ذلك خياران في التصميم. تَستعمل النسبُ المؤكَّدة والرسمُ البياني الأعوامَ المكتملة وحدها،
-           حيث استقرّ التشويه إلى حدّ كبير. ويُلخَّص العام الجاري بالترتيب، لأن ترتيب الأسرع صعودًا يصمد أمام
-           تشويهٍ يرفع كل شيء معًا. وكلما أتمّ OpenAlex الفهرسة ترسّخت الأعوام الأخيرة.</p>
+        <h2 class="rule-head"><span>لماذا تُعدّ بيانات الأعوام الأخيرة أولية؟</span></h2>
+        <p>يواصل OpenAlex إضافة سجلات العام بعد انتهائه، وقد تُضاف الملخّصات بعد فهرسة الأوراق
+           نفسها. وقد تتغيّر بذلك حصص الموضوعات وترتيبها، ولا سيما في الأعوام الأخيرة.</p>
+        <p>تقف الرسوم والنسب السنوية عند آخر أعوام المقارنة. ويظلّ هذا الحد قائمًا حتى يُراجَع،
+           ولا يتغيّر تلقائيًا مع بدء عام جديد. وقد تتغيّر أرقام أعوام المقارنة أيضًا مع تحديث الفهرس.</p>
       </section>
 
       <section class="feature">
@@ -329,7 +317,7 @@
       <section class="feature">
         <h2 class="rule-head"><span>مجموعة البيانات</span></h2>
         <p>السلسلة الكاملة متاحة للتنزيل في ملفّ CSV واحد بالتنسيق الطولي: صفّ لكل مفهوم في كل عام، لكل عام
-           مسجَّل. وآخر عام هو العام الجاري الجزئي، وهو مُعلَّم أوّليًّا أعلاه، وما عداه أعوام مكتملة.</p>
+           مسجَّل. وتُعدّ بياناتُ ما بعد آخر أعوام المقارنة أولية.</p>
         <table class="dict">
           <thead>
             <tr><th>العمود</th><th>النوع</th><th>المعنى</th></tr>
@@ -378,8 +366,8 @@
     </div>
   </footer>
 
-  <script src="assets/i18n.js?v=16"></script>
+  <script src="assets/i18n.js?v=17"></script>
   <script src="assets/theme.js?v=2"></script>
-  <script src="assets/about.js?v=1"></script>
+  <script src="assets/about.js?v=2"></script>
 </body>
 </html>

@@ -145,8 +145,10 @@ function render() {
   setHTML("facts", facts.map(([dt, dd]) => `<div class="fact"><dt>${dt}</dt>${dd}</div>`).join(""));
 
   const note = document.getElementById("provisional-note");
-  if (data.current_year && note) {
-    let txt = T("c_provisional", { year: data.current_year });
+  const provisional = data.provisional_years || (data.current_year ? [data.current_year] : []);
+  if (provisional.length && note) {
+    const years = new Intl.ListFormat(curLang(), { type: "conjunction" }).format(provisional.map(String));
+    let txt = T("cover_excluded", { years });
     const leaders = (ctx.latest && ctx.latest.current_year && ctx.latest.current_year.leaders) || [];
     if (leaders.some(l => l.id === c.id)) txt += T("c_provisional_leader", { year: data.current_year });
     note.textContent = txt; note.classList.remove("hidden");
